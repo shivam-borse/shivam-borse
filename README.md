@@ -2,8 +2,7 @@
 <!--
 **shivam-borse/shivam-borse** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-# 💫 About Me:
-Aspiring data analyst, automation and robotics student <br>I am a third-year Diploma student in Automation and Robotics, currently expanding my knowledge in Data Analytics and Data Science through professional training.<br>I enjoy working with data, exploring technology, solving practical problems, and developing analytical skills through hands-on projects.<br>Currently building my foundation in Excel, Python, data analysis, and automation while continuously working on practical projects.
+ building my foundation in Excel, Python, data analysis, and automation while continuously working on practical projects.
 
 
 ## 🌐 Socials:
